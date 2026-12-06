@@ -1,0 +1,12 @@
+#!/usr/bin/env fish
+
+cp ~/tmp/latest-dotfiles/list ~/scripts/dotfiles-github/
+cp ~/tmp/latest-dotfiles/auto ~/scripts/dotfiles-github/
+cp ~/tmp/latest-dotfiles/README.md ~/scripts/dotfiles-github/
+
+while read -l line
+    dotfiles add "$line"
+end < ~/tmp/latest-dotfiles/list
+
+dotfiles commit -m "updated"
+dotfiles push
