@@ -1,8 +1,0 @@
-[Desktop Entry]
-Type=Application
-Name=rundll32
-MimeType=application/x-wine-extension-appref-ms;
-Exec=env "WINEPREFIX=/home/rudra/Games/Assetto Corsa" wine start /ProgIDOpen "Application.Reference" %f
-NoDisplay=true
-StartupNotify=true
-Icon=5742_rundll32.0

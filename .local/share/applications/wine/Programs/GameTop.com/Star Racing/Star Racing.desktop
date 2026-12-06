@@ -1,8 +1,0 @@
-[Desktop Entry]
-Name=Star Racing
-Exec=env WINEPREFIX="/home/rudra/Games/Star Racing" /home/ubuntu/buildbot/runners/wine/lutris-4.21-x86_64/bin/wine C:\\\\windows\\\\command\\\\start.exe /Unix /home/rudra/Games/Star\\ Racing/dosdevices/c:/ProgramData/Microsoft/Windows/Start\\ Menu/Programs/GameTop.com/Star\\ Racing/Star\\ Racing.lnk
-Type=Application
-StartupNotify=true
-Path=/home/rudra/Games/Star Racing/dosdevices/c:/Program Files (x86)/GameTop.com/Star Racing
-Icon=670B_game-shell.0
-StartupWMClass=game-shell.exe

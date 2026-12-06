@@ -1,8 +1,0 @@
-[Desktop Entry]
-Version=1.0
-Terminal=false
-Type=Application
-Name=Expense Tracker
-Exec=/opt/brave-bin/brave --profile-directory=Default --new-window --app=https://docs.google.com/spreadsheets/d/1anAEVkRV4Tu0DIqUabFMvaDvMTmtIxFw3st4biJI398/edit?gid=0#gid=0
-Icon=/home/rudra/.local/share/applications/webapps/icons/excel.png
-Keywords=physics;project;idea;

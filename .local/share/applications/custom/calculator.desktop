@@ -1,9 +1,0 @@
-[Desktop Entry]
-Version=1.0
-Terminal=false
-Type=Application
-Name=Calculator
-GenericName=Python + kitty
-Exec=bash /home/rudra/scripts/app-groups/calculator
-Icon=/home/rudra/.local/share/applications/webapps/icons/calculator.png
-Keywords=python;calculator;

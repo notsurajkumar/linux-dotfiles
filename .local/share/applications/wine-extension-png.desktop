@@ -1,8 +1,0 @@
-[Desktop Entry]
-Type=Application
-Name=Wine Internet Explorer
-MimeType=image/png;
-Exec=env WINEPREFIX="/home/rudra/Games/Assetto Corsa" /home/ubuntu/buildbot/runners/wine/lutris-4.21-x86_64/bin/wine start /ProgIDOpen pngfile %f
-NoDisplay=true
-StartupNotify=true
-Icon=7596_iexplore.0
