@@ -26,20 +26,17 @@ vlc vlc-plugins-all
 bluez bluez-utils blueman
 starship
 imagemagick
-zathura
 aria2
 ttf-jetbrains-mono-nerd
 noto-fonts-emoji
 libde265 ffmpeg
 easyeffects
-lsp-plugins-lv2
+lsp-plugins
 man
 pacman-contrib
 unzip
-sxiv
 nmap
 tcpdump
-swaync
 dex
 alacritty
 android-tools
@@ -52,4 +49,3 @@ okular
 matugen
 rofi-emoji
 rofi-calc
-helvum

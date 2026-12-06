@@ -12,7 +12,6 @@ prefer = "saturation"
 [templates.waybar]
 input_path = "~/.config/matugen/templates/colors.css"
 output_path = "~/.config/matugen/output/colors.css"
-post_hook = "pkill -SIGUSR2 waybar || true"
 
 [templates.rofi]
 input_path = "~/.config/matugen/templates/colors.rasi"
@@ -29,6 +28,18 @@ output_path = '~/.cache/wal/base46-light.lua'
 [templates.pywal]
 input_path = '~/.local/share/wallsync/waltemplate'
 output_path = '~/.cache/wal/colors'
+
+[templates.cava]
+input_path = '~/.config/matugen/templates/cava.ini'
+output_path = '~/.config/matugen/output/cava-matugen'
+post_hook = '''
+mkdir -p ~/.config/cava/themes
+ln -sf "$HOME/.config/matugen/output/cava-matugen" "$HOME/.config/cava/themes/matugen"
+pkill -USR1 cava || true
+'''
+
+
+
 
 [config.custom_colors.red]
 color = "#FF0000"

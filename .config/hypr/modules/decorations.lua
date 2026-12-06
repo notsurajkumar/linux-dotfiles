@@ -90,7 +90,7 @@ hl.window_rule({
 
 
 --- waybar blur (to apply, reduce opacity of background of waybar from style.css)
-hl.layer_rule({ match = { namespace = "waybar" }, blur = true })
+hl.layer_rule({ match = { namespace = "waybar" }, blur = true  })
 
 
 --------------------------------------------------------------------------------

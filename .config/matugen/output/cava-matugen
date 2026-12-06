@@ -1,0 +1,13 @@
+[color]
+background = 'default'
+foreground = '#a0cafd'
+
+gradient = 1
+gradient_color_1 = '#1a4975'
+gradient_color_2 = '#a0cafd'
+gradient_color_3 = '#d7bee4'
+
+horizontal_gradient = 0
+horizontal_gradient_color_1 = '#1a4975'
+horizontal_gradient_color_2 = '#a0cafd'
+horizontal_gradient_color_3 = '#d7bee4'

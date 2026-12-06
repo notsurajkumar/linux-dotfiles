@@ -8,3 +8,5 @@ hl.window_rule({
   float = true
 })
 
+
+--hl.bind("SUPER + CTRL + R", hl.dsp.exec_cmd("killall swaync && swaync-client -op"))

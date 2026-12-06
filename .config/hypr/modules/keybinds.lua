@@ -24,8 +24,8 @@ hl.define_submap("resize", function()
     hl.bind("K", hl.dsp.window.resize({ x = 0, y = -10, relative = true}), { repeating = true })
 
     -- Use `reset` to go back to the global submap
-    hl.bind("Caps_Lock", hl.dsp.submap("reset"))
     hl.bind("escape", hl.dsp.submap("reset"))
+    hl.bind("Caps_Lock", hl.dsp.submap("reset"), { release = true, ignore_mods = true })
 
 end)
 -- Keybinds further down will be global again...
@@ -40,8 +40,9 @@ hl.bind("XF86MonBrightnessUp",  hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%+")
 hl.bind("XF86MonBrightnessDown",hl.dsp.exec_cmd("brightnessctl -e4 -n2 set 5%-"),                  { locked = true, repeating = true })
 
 
--- toggle waybar without killing it
-hl.bind("SUPER + B", hl.dsp.exec_cmd("killall -SIGUSR1 waybar"))
+-- toggle waybar (kills/spawns it)
+--hl.bind("SUPER + B", hl.dsp.exec_cmd("killall -SIGUSR1 waybar"))
+hl.bind("SUPER + B", hl.dsp.exec_cmd("bash ~/.config/waybar/toggle.sh"))
 
 -- toggle fullscreen
 hl.bind("SUPER + A", hl.dsp.window.fullscreen())
@@ -51,6 +52,8 @@ hl.bind("SUPER + F", hl.dsp.window.float({ action = "toggle" }))
 
 -- wallpaper switcher
 hl.bind("SUPER + W", hl.dsp.exec_cmd("bash /home/rudra/scripts/wallpaper_switcher/wallpaper_switcher.sh"))
+hl.bind("SUPER + SHIFT + W", hl.dsp.exec_cmd("bash /home/rudra/scripts/wallpaper_switcher/wallpaper_random.sh"))
+hl.bind("SUPER + CTRL + W", hl.dsp.exec_cmd("bash /home/rudra/scripts/wallpaper_switcher/wallpaper_random.sh"))
 
 -- rofi launcher and its shortcuts
 hl.bind("CTRL + space", hl.dsp.exec_cmd("rofi -show drun -modi \"drun,calc\" -no-show-match -no-sort"))
