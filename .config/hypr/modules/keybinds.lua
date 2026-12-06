@@ -150,10 +150,10 @@ hl.bind("ALT + CTRL + M", hl.dsp.exec_cmd("~/.config/hypr/volume.sh zero && wpct
 hl.bind("SHIFT + CTRL + D", hl.dsp.dpms({ action = "enable" }))
 
 -- copilot key reassign
-hl.bind("ALT + SUPER + SHIFT + F23", hl.dsp.exec_cmd("hyprlock"))
+hl.bind("ALT + SUPER + SHIFT + code:201", hl.dsp.exec_cmd("hyprlock"))
 hl.bind("Super_L + Shift_L + XF86Assistant", hl.dsp.exec_cmd("hyprlock"))
-hl.bind("SUPER + SHIFT + F23", hl.dsp.exec_cmd("dex ~/.local/share/applications/webapps/gemini.desktop"))
-hl.bind("CTRL + SUPER + SHIFT + F23", hl.dsp.exec_cmd("dex ~/.local/share/applications/webapps/chatgpt.desktop"))
+hl.bind("SUPER + SHIFT + code:201", hl.dsp.exec_cmd("dex ~/.local/share/applications/webapps/gemini.desktop"))
+hl.bind("CTRL + SUPER + SHIFT + code:201", hl.dsp.exec_cmd("dex ~/.local/share/applications/webapps/chatgpt.desktop"))
 
 
 -- toggle dwindle and scrolling
