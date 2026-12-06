@@ -1,0 +1,109 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+
+  "logo": {
+    "source": "arch_small",
+    "color": {
+      "1": "#C4A7E7"
+    },
+    "padding": {
+      "top": 2,
+      "right": 4,
+      "left": 2
+    }
+  },
+
+  "display": {
+    "separator": " ",
+    "key": {
+      "width": 13
+    }
+  },
+
+  "modules": [
+    "break",
+    "break",
+    {
+      "type": "os",
+      "key": " OS",
+      "keyWidth": 13,
+      "keyColor": "#C4A7E7",
+      "color": "#E0DEF4",
+      "format": "Arch Linux"
+    },
+    {
+      "type": "osage",
+      "key": " OS Age",
+      "keyWidth": 13,
+      "keyColor": "#C4A7E7",
+      "color": "#E0DEF4"
+    },
+    {
+      "type": "host",
+      "key": "🖥 Host",
+      "keyWidth": 13,
+      "keyColor": "#C4A7E7",
+      "color": "#E0DEF4",
+      "format": "rudra"
+    },
+    {
+      "type": "shell",
+      "key": "> Shell",
+      "keyWidth": 13,
+      "keyColor": "#C4A7E7",
+      "color": "#E0DEF4",
+      "format": "fish"
+    },
+    {
+      "type": "terminal",
+      "key": " Terminal",
+      "keyWidth": 13,
+      "keyColor": "#C4A7E7",
+      "color": "#E0DEF4",
+      "format": "kitty"
+    },
+    {
+      "type": "wm",
+      "key": " WM",
+      "keyWidth": 13,
+      "keyColor": "#C4A7E7",
+      "color": "#E0DEF4",
+      "format": "{}"
+    },
+    {
+      "type": "cpu",
+      "key": "󰍛 Processor",
+      "keyWidth": 13,
+      "keyColor": "#C4A7E7",
+      "color": "#E0DEF4",
+      "format": "Intel Core Ultra 5 225H"
+    },
+    {
+      "type": "gpu",
+      "key": "󰢮 GPU",
+      "keyWidth": 13,
+      "keyColor": "#C4A7E7",
+      "color": "#E0DEF4",
+      "format": "Intel Arc 130T"
+    },
+    {
+      "type": "memory",
+      "key": "🎟 RAM",
+      "keyWidth": 13,
+      "keyColor": "#C4A7E7",
+      "color": "#E0DEF4",
+      "format": "{}/{}"
+    },
+    {
+      "type": "uptime",
+      "key": " Uptime",
+      "keyWidth": 13,
+      "keyColor": "#C4A7E7",
+      "color": "#E0DEF4"
+    },
+
+    "break",
+    "break",
+    "break"
+  ]
+}

@@ -1,0 +1,16 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR __fish_webconfig_theme_notification:set\x2dtheme\x2dv1\x2d\x233
+SETUVAR fish_color_command:005f87
+SETUVAR fish_color_comment:93a1a1
+SETUVAR fish_color_end:859900
+SETUVAR fish_color_error:dc322f
+SETUVAR fish_color_keyword:d7005f
+SETUVAR fish_color_normal:363b40
+SETUVAR fish_color_param:4b5263
+SETUVAR fish_color_quote:2aa198
+SETUVAR fish_color_redirection:6c71c4
+SETUVAR fish_color_search_match:\x2d\x2dbackground\x3deee8d5
+SETUVAR fish_color_selection:\x2d\x2dbackground\x3deee8d5
+SETUVAR fish_color_valid_path:\x2d\x2dunderline
+SETUVAR fish_user_paths:/home/rudra/\x2espicetify

@@ -1,0 +1,33 @@
+# Normal text / general output
+set -U fish_color_normal 363b40
+
+# Commands (e.g., ls, git, echo)
+set -U fish_color_command 005f87
+
+# Keywords (e.g., if, else, while)
+set -U fish_color_keyword d7005f
+
+# Quotes (string literals)
+set -U fish_color_quote 2aa198
+
+# Redirection symbols (<, >, |)
+set -U fish_color_redirection 6c71c4
+
+# Process/job/end operators
+set -U fish_color_end 859900
+
+# Error messages or invalid commands
+set -U fish_color_error dc322f
+
+# Parameters/arguments
+set -U fish_color_param 4b5263
+
+# Comments
+set -U fish_color_comment 93a1a1
+
+# Match selections or search highlights
+set -U fish_color_search_match --background=eee8d5
+set -U fish_color_selection --background=eee8d5
+
+# Valid/invalid path highlights
+set -U fish_color_valid_path --underline

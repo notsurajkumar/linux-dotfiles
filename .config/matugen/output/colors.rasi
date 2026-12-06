@@ -1,0 +1,14 @@
+* {
+    bg:              #14140c;
+    bg-elevated:     #202018;
+    bg-hover:        #2a2a22;
+    fg:              #e5e3d6;
+    fg-muted:        #c9c7b6;
+    accent:          #c7cc79;
+    on-accent:       #303300;
+    accent-soft:     #464a02;
+    on-accent-soft:  #e3e892;
+    border:          #47473b;
+    urgent:          #ffb4ab;
+    on-urgent:       #690005;
+}
