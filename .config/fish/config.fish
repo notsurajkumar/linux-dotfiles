@@ -112,6 +112,7 @@ end
 
 #alias dotfiles "git --git-dir=$HOME/tmp/dotfiles-git/.cfg/ --work-tree=$HOME"
 alias dotfiles "git --git-dir=$HOME/tmp/latest-dotfiles/.cfg/ --work-tree=$HOME"
+alias dotfilesbkp="fish ~/tmp/latest-dotfiles/auto"
 
 
 
