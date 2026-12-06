@@ -12,6 +12,8 @@ cava
 cliphist
 hyprshot
 mpv
+mpv-mpris
+playerctl
 gum
 fzf
 yt-dlp

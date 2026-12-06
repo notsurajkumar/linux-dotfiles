@@ -1,13 +1,13 @@
 [color]
 background = 'default'
-foreground = '#a0cafd'
+foreground = '#ffb5a0'
 
 gradient = 1
-gradient_color_1 = '#1a4975'
-gradient_color_2 = '#a0cafd'
-gradient_color_3 = '#d7bee4'
+gradient_color_1 = '#723523'
+gradient_color_2 = '#ffb5a0'
+gradient_color_3 = '#d8c58d'
 
 horizontal_gradient = 0
-horizontal_gradient_color_1 = '#1a4975'
-horizontal_gradient_color_2 = '#a0cafd'
-horizontal_gradient_color_3 = '#d7bee4'
+horizontal_gradient_color_1 = '#723523'
+horizontal_gradient_color_2 = '#ffb5a0'
+horizontal_gradient_color_3 = '#d8c58d'
